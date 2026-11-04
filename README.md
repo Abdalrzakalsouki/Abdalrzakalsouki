@@ -2,6 +2,10 @@
 
 Frontend developer based in the Netherlands. I build web and mobile apps with React, React Native and Next.js, and I'm growing towards the full picture: how systems are designed, how data is modelled and how software gets shipped.
 
+## Currently building
+
+🚧 **GiveFocus** (work in progress): a project that helps people contribute to the world while improving their own lives. Set a goal, stay accountable, and turn your progress into good for others.
+
 ## Currently learning
 
 - **Software architecture**: structuring apps so they stay easy to change
