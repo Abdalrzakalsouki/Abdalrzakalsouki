@@ -4,7 +4,7 @@ Frontend developer based in the Netherlands. I build web and mobile apps with Re
 
 ## Currently building
 
-🚧 **GiveFocus** (work in progress): a project that helps people contribute to the world while improving their own lives. Set a goal, stay accountable, and turn your progress into good for others.
+🚧 **Pledge** (work in progress): a project that helps people contribute to the world while improving their own lives. Set a goal, stay accountable, and turn your progress into good for others.
 
 ## Currently learning
 
