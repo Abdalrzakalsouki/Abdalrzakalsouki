@@ -1,6 +1,6 @@
 # Hi, I'm Abdulrazzak 👋
 
-Frontend developer based in the Netherlands. I build web and mobile apps with React, React Native and Next.js, and I'm growing towards the full picture: how systems are designed, how data is modelled and how software gets shipped.
+Software engineer based in the Netherlands. I build web and mobile apps with React, React Native and Next.js, and I'm growing towards the full picture: how systems are designed, how data is modelled and how software gets shipped.
 
 ## Currently building
 
