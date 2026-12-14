@@ -1,6 +1,6 @@
 # Hi, I'm Abdulrazzak 👋
 
-**Product Software Engineer** in Amsterdam. I build digital products from concept to production: mobile and web with React Native, React, Next.js and TypeScript. For over three years I've done that at Valtes, an AI-driven healthcare startup.
+**Product Software Engineer** in Amsterdam. I build digital products from concept to production: mobile and web with React Native, React, Next.js and TypeScript. My background is in AI healthcare and e-commerce startups.
 
 [Portfolio](https://abdulrazzakalsssouki.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdulrazzakalsssouki/) · [Email](mailto:abdulrzakalsssouki@gmail.com)
 
