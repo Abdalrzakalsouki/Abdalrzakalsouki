@@ -9,19 +9,19 @@
 ### De Mantelzorg App · Valtes
 A cross-platform app for informal caregivers, used by 10+ Dutch municipalities and care organisations.
 I took the frontend from Figma to production: 40+ screens, 10,000+ Google Play downloads, designed for older adults with high-contrast themes and screen-reader testing.
-🏆 Valtes won the 2024 National Healthcare Innovation Audience Award.
+🏆 Valtes won the 2024 National Healthcare Innovation Audience Award.\
 `React Native` `Expo` `TypeScript`
 
 ### Buurtalarm · Valtes
-A community safety app with proximity alerts, push notifications and map navigation. I delivered the frontend.
+A community safety app with proximity alerts, push notifications and map navigation. I delivered the frontend.\
 `React Native` `Expo` `TypeScript`
 
 ### [Kindnu](https://nuwah.nl/en/kindnu/) · my own product, in internal testing
-Set a goal and pledge a charity donation if you miss it. I designed the Supabase backend (12 PostgreSQL tables, 25 row-level security policies, scheduled jobs) and test it in CI with pgTAP, Jest and Maestro.
+Set a goal and pledge a charity donation if you miss it. I designed the Supabase backend (12 PostgreSQL tables, 25 row-level security policies, scheduled jobs) and test it in CI with pgTAP, Jest and Maestro.\
 `React Native` `Expo` `Supabase` `PostgreSQL`
 
 ### [Slotly](https://github.com/Abdalrzakalsouki/Slotly) · backend learning project, in progress
-A booking platform API, built stage by stage, with tests and CI.
+A booking platform API, built stage by stage, with tests and CI.\
 `NestJS` `TypeScript` `PostgreSQL` `Docker`
 
 <sub>Earlier work: [UI projects](https://github.com/Abdalrzakalsouki/UI) · [APIs](https://github.com/Abdalrzakalsouki/API)</sub>
