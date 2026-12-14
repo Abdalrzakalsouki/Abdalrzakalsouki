@@ -1,6 +1,6 @@
 # Hi, I'm Abdulrazzak 👋
 
-**Product Software Engineer** in Amsterdam. I build digital products from concept to production: mobile and web with React Native, React, Next.js and TypeScript. I have a strong background in AI healthcare and e-commerce startups.
+**Product Software Engineer** in Amsterdam. I build digital products from concept to production: mobile and web with React Native, React, Next.js and TypeScript with a strong background in AI healthcare and e-commerce startups.
 
 [Portfolio](https://abdulrazzakalsssouki.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdulrazzakalsssouki/) · [Email](mailto:abdulrzakalsssouki@gmail.com)
 
