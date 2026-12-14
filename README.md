@@ -1,34 +1,33 @@
 # Hi, I'm Abdulrazzak 👋
 
-Software engineer based in the Netherlands. I build web and mobile apps with React, React Native and Next.js, and I'm growing towards the full picture: how systems are designed, how data is modelled and how software gets shipped.
+**Product Software Engineer** in Amsterdam. I build digital products from concept to production: mobile and web with React Native, React, Next.js and TypeScript. For over three years I've done that at Valtes, an AI-driven healthcare startup.
 
-## Currently building
+[Portfolio](https://abdulrazzakalsssouki.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abdulrazzakalsssouki/) · [Email](mailto:abdulrzakalsssouki@gmail.com)
 
-🚧 **Pledge** (work in progress): a project that helps people contribute to the world while improving their own lives. Set a goal, stay accountable, and turn your progress into good for others.
+## Featured work
 
-## Currently learning
+### De Mantelzorg App · Valtes
+A cross-platform app for informal caregivers, used by 10+ Dutch municipalities and care organisations.
+I took the frontend from Figma to production: 40+ screens, 10,000+ Google Play downloads, designed for older adults with high-contrast themes and screen-reader testing.
+🏆 Valtes won the 2024 National Healthcare Innovation Audience Award.
+`React Native` `Expo` `TypeScript`
 
-- **Software architecture**: structuring apps so they stay easy to change
-- **Database design**: data modelling, relations, indexing and migrations
-- **DevOps**: CI/CD, containers and deployment
+### Buurtalarm · Valtes
+A community safety app with proximity alerts, push notifications and map navigation. I delivered the frontend.
+`React Native` `Expo` `TypeScript`
 
-## What I work with
+### [Kindnu](https://nuwah.nl/en/kindnu/) · my own product, in internal testing
+Set a goal and pledge a charity donation if you miss it. I designed the Supabase backend (12 PostgreSQL tables, 25 row-level security policies, scheduled jobs) and test it in CI with pgTAP, Jest and Maestro.
+`React Native` `Expo` `Supabase` `PostgreSQL`
 
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+### [Slotly](https://github.com/Abdalrzakalsouki/Slotly) · backend learning project, in progress
+A booking platform API, built stage by stage, with tests and CI.
+`NestJS` `TypeScript` `PostgreSQL` `Docker`
 
-## Projects
+<sub>Earlier work: [UI projects](https://github.com/Abdalrzakalsouki/UI) · [APIs](https://github.com/Abdalrzakalsouki/API)</sub>
 
-- [**Portfolio**](https://github.com/Abdalrzakalsouki/Portfolio): my portfolio site, live at [abdulrazzakalsssouki.vercel.app](https://abdulrazzakalsssouki.vercel.app)
-- [**UI**](https://github.com/Abdalrzakalsouki/UI): website templates, components and small front-end apps
-- [**API**](https://github.com/Abdalrzakalsouki/API): small REST APIs in Node.js, TypeScript and ASP.NET Core
+## Toolbox
 
-## Contact
-
-📫 abdulrzakalsssouki@gmail.com
+**Build:** TypeScript · React · React Native · Expo · Next.js · Node.js · NestJS · PostgreSQL · Supabase · Strapi · Docker\
+**Quality:** Jest · Playwright · Maestro · CI/CD · accessibility (WCAG) · PostHog\
+**AI-assisted development:** Claude Code · Cursor · OpenAI Codex
